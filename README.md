@@ -1,2 +1,7 @@
-#                                                     WebDev
-<a href="https://readme-typing-svg.demolab.com?font=Josefin+Sans&size=40&color=00BC00&background=000000&center=true&vCenter=true&multiline=true&width=950&height=600&lines=01001110+01101001+01101000;+01101001+01101100+00100000;+01101000+01101001+01100011;+00101110+00100000+01001101;+01101111+01110010;+01101111+01101110"><img src="https://readme-typing-svg.demolab.com?font=Josefin+Sans&size=40&duration=3000&pause=500&color=360672&background=263F6800&center=true&vCenter=true&repeat=true&width=500&lines=Web+Development;2+1+B+0+3+0+1+4+5" alt="..." /></a>
+# WebDev
+
+Web-development coursework organized under [Lab1](Lab1/) through [Lab10](Lab10/). The repository includes HTML and CSS exercises, Angular applications, Python exercises, and Django backends.
+
+Angular applications keep their dependencies and npm commands in their own `package.json`. Django projects expose their management commands through their own `manage.py`.
+
+Examples include the [Lab4 Angular application](Lab4/app/package.json), [Lab7 Django project](Lab7/task2/myproject/manage.py), and [Lab8 Django backend](Lab8/shop_back/manage.py).
